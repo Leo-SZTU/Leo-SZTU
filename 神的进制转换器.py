@@ -1,0 +1,5 @@
+code=int(input("请输入要转进制的数字"))
+print(f"二进制为{bin(code)[2:]}")
+print(f"八进制为{oct(code)[2:]}")
+print(f"十六进制为{hex(code)[2:]}")
+input("按回车键退出...")
